@@ -6,7 +6,7 @@ Demo Bot: [Invite Here](https://discord.com/oauth2/authorize?client_id=752922609
 - Node.js 16.6.0 or newer
 - npm installed
 
-## 🚀 Getting Started
+## Getting Started
 ```
 git clone https://github.com/saiteja-madha/discord-js-bot.git
 cd discord-js-bot
