@@ -1,5 +1,3 @@
-### 🔨 Moderation Commands
-
 Command | Description
 ------------ | -------------
 `ban <@member(s)> [reason]` | Ban the the mentioned member(s)
