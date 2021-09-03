@@ -1,8 +1,9 @@
-# Automod Commands
+## About
 > - These commands can only be configured by members who have Permission.MANAGE_SERVER
 > - The bot moderates messages only in channels where it has Permission.MESSAGE_MANAGE
 > - The bot ignores messages sent by users having Permission.KICK_MEMBERS, Permission.BAN_MEMBERS, Permission.MANAGE_SERVER
 
+## Commands
 Command | Description
 ------------ | -------------
 `automodstatus` | check automod configuration for this guild
