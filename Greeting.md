@@ -30,3 +30,7 @@ Command | Description
 > {inviter:name} : Inviter Name <br>
 > {inviter:tag} : Inviter Tag <br>
 > {invites} : Inviter Invites <br>
+
+**NOTE**
+For invite data to be fetched make sure that `invitetracking` is enabled<br>
+`!invitetracking ON`
